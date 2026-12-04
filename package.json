@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "author": "thavixt@github",
+  "main": "index.ts",
+  "devDependencies": {
+    "@tsconfig/bun": "^1.0.12",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "description": "",
+  "license": "ISC",
+  "scripts": {
+    "hello": "bun run index.ts",
+    "code": "bun code.ts"
+  },
+  "type": "module"
+}

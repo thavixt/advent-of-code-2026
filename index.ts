@@ -1,0 +1,1 @@
+console.log("Hello from Advent of Code 2026!");
