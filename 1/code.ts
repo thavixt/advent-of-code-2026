@@ -16,7 +16,7 @@ console.log(acc)
 const h = Object.entries(acc);
 console.log(h)
 
-const sorted = h.sort((a, b) => a[1] >= b[1] ? 1 : -1)
+export const sorted = h.sort((a, b) => a[1] >= b[1] ? 1 : -1)
 console.log(sorted)
 
 const top = sorted.slice(-3);
